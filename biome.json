@@ -13,7 +13,8 @@
       "!.next",
       "!dist",
       "!build",
-      "!nais"
+      "!nais",
+      "!**/*.md"
     ]
   },
   "formatter": {
