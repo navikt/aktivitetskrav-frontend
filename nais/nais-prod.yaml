@@ -60,7 +60,7 @@ spec:
     outbound:
       rules:
         - application: nav-dekoratoren
-          namespace: personbruker
+          namespace: navno
         - application: aktivitetskrav-backend
       external:
         - host: www.nav.no
